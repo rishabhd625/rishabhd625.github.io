@@ -1,5 +1,6 @@
 ---
 layout: project-custom
+order: 5
 title: "Vintage Coffee Grinder Redesign"
 category: "CAD & Mechanical Design"
 org: "MAE 2250 — Introduction to Mechanical Design"
@@ -77,20 +78,26 @@ description: >-
   <p class="section-eyebrow r">Component Decisions</p>
   <h2 class="section-heading r">Five decisions worth explaining</h2>
   <p class="problem-text r" style="margin-bottom: 1.75rem;">
-    The BOM has eleven component types. Most are straightforward sourcing calls.
-    These five each required an engineering decision beyond just picking a part.
+    The BOM has eleven component types. Most are straightforward sourcing calls —
+    five required an engineering decision beyond just picking a part.
   </p>
+
+  <div class="proj-img-wrap r">
+    <img class="proj-img" src="/assets/images/coffee-grinder/cad-render.png" alt="Isometric CAD render of full assembled grinder — dark material on grid background, showing external housing with cutaway windows, crank handle on right, hex nut on top, miter gears and burrs visible through openings" loading="lazy" />
+    <p class="proj-img-caption">Final CAD assembly — cutaway housing exposes the miter gear area, burr zone, and collection area. Hex nut on top shaft and crank handle on right.</p>
+  </div>
+
+  <div class="proj-img-wrap r" style="margin-top: 1.5rem; margin-bottom: 1.75rem;">
+    <img class="proj-img" src="/assets/images/coffee-grinder/exploded-view.png" alt="Exploded view of all major components — hex nut and main shaft pulling up from housing, crank assembly pulling right, miter gears and conical burrs separated, mounting screws dropped below" loading="lazy" />
+    <p class="proj-img-caption">Exploded view showing all 11 component types, sourced from McMaster-Carr and 3D printed, with machining operations including shaft shortening, hex milling, boring, and threading</p>
+  </div>
 
   <div class="callout-box r">
     <p class="callout-eyebrow">Main Shaft — McMaster 1265K71</p>
     <p class="callout-title">Three machining operations on one off-the-shelf rod</p>
     <p class="callout-text">
-      A standard steel shaft, cut to length — but both ends had to do different jobs.
-      One end was <strong>milled to a hex profile</strong> to mate with the miter gear
-      without slipping under torque. The other was <strong>threaded</strong> to accept
-      a hex nut that holds the vertical shaft in place axially. That's three operations
-      (cut, mill, thread) on a single McMaster rod — exactly the kind of decision the
-      assignment was designed to surface.
+      One end <strong>hex-milled</strong> to key into the miter gear, the other
+      <strong>threaded</strong> for a locking hex nut — cut, mill, thread on a single stock rod.
     </p>
   </div>
 
@@ -98,24 +105,18 @@ description: >-
     <p class="callout-eyebrow">Miter Gears — McMaster 2600N1</p>
     <p class="callout-title">The axis change — and a bore that needed adjusting</p>
     <p class="callout-text">
-      The miter gears do the core mechanical work: converting <strong>horizontal crank
-      rotation to vertical burr drive</strong> through a 90° axis change. The constraint
-      was fit — the bores as-purchased were slightly too small for the shaft diameter.
-      Rather than sourcing a custom gear, the fix was <strong>boring them out</strong> to
-      the needed clearance, keeping everything within McMaster stock while solving the
-      interference.
+      Converts horizontal crank rotation to vertical burr drive through a 90° turn.
+      The stock bore was slightly undersized, so it was <strong>bored out</strong> to fit
+      rather than sourcing a custom gear.
     </p>
   </div>
 
   <div class="callout-box r">
     <p class="callout-eyebrow">Crank Handle — McMaster 6547N15</p>
-    <p class="callout-title">One M2 set screw turns a free-spinning handle into a locked drive input</p>
+    <p class="callout-title">One set screw turns a free-spinning handle into a locked drive input</p>
     <p class="callout-text">
-      Without a positive mechanical stop, the handle would spin freely on the shaft
-      under any load. The solution: <strong>bore the handle for shaft fit</strong>, then
-      drill and tap a radial hole for an M2 set screw. One small threaded fastener
-      locks rotation without modifying shaft geometry or adding external hardware —
-      the simplest mechanically-sound fix available within the sourcing constraint.
+      Bored for a shaft fit, then drilled and tapped for a radial <strong>M2 set screw</strong> —
+      locking rotation with one fastener instead of reworking the shaft.
     </p>
   </div>
 
@@ -123,13 +124,8 @@ description: >-
     <p class="callout-eyebrow">Ball Bearings — McMaster 5972K93 (×3)</p>
     <p class="callout-title">Standard bearings, 3D-printed housing — tolerance is the design problem</p>
     <p class="callout-text">
-      Three bearings support the two shafts, allowing free rotation while holding
-      position. The constraint: the housing they seat in is <strong>3D printed</strong>,
-      one of the three allowed self-fabricated parts. That meant designing the housing
-      geometry in Fusion to accept the standard bearing ODs precisely, and
-      <strong>tapping the housing directly</strong> for all threaded connections rather
-      than using inserts. The CAD had to get the bore diameters right for the bearings
-      to seat without play.
+      Housed in a <strong>3D-printed</strong> mount, one of three allowed self-fabricated
+      parts — bores sized in CAD for a zero-play fit, threads tapped directly into the print.
     </p>
   </div>
 
@@ -137,24 +133,10 @@ description: >-
     <p class="callout-eyebrow">Conical Burrs — GrabCAD (reverse-engineered)</p>
     <p class="callout-title">The one allowed exception — and why it was justified</p>
     <p class="callout-text">
-      Every other component came from McMaster. The burrs were the single exception:
-      their conical grinding geometry isn't machinable with class shop resources, and
-      no suitable off-the-shelf part exists on McMaster-Carr. The solution was a
-      <strong>reverse-engineered CAD model from GrabCAD</strong> — acceptable per the
-      assignment rules as the one permitted departure from the sourcing constraint.
-      Using it required explicit justification in the documentation, not just plugging
-      in a convenient model.
+      No shop-machinable or off-the-shelf option existed for the conical grinding geometry,
+      so the burrs were <strong>reverse-engineered from a GrabCAD model</strong> — the one
+      permitted departure from the McMaster-only sourcing rule.
     </p>
-  </div>
-
-  <div class="proj-img-wrap r" style="margin-top: 2rem;">
-    <img class="proj-img" src="/assets/images/coffee-grinder/cad-render.png" alt="Isometric CAD render of full assembled grinder — dark material on grid background, showing external housing with cutaway windows, crank handle on right, hex nut on top, miter gears and burrs visible through openings" loading="lazy" />
-    <p class="proj-img-caption">Final CAD assembly — cutaway housing exposes the miter gear area, burr zone, and collection area. Hex nut on top shaft and crank handle on right.</p>
-  </div>
-
-  <div class="proj-img-wrap r" style="margin-top: 1.5rem;">
-    <img class="proj-img" src="/assets/images/coffee-grinder/exploded-view.png" alt="Exploded view of all major components — hex nut and main shaft pulling up from housing, crank assembly pulling right, miter gears and conical burrs separated, mounting screws dropped below" loading="lazy" />
-    <p class="proj-img-caption">Exploded view showing all 11 component types, sourced from McMaster-Carr and 3D printed, with machining operations including shaft shortening, hex milling, boring, and threading</p>
   </div>
 </section>
 

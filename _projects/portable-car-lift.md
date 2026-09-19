@@ -1,5 +1,6 @@
 ---
 layout: project-custom
+order: 3
 title: "Portable Car Lift"
 category: "Assistive Technology"
 org: "Cornell Assistive Technologies"

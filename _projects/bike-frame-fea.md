@@ -1,5 +1,6 @@
 ---
 layout: project-custom
+order: 1
 title: "Bike Frame FEA Analysis & Optimization"
 category: "Structural Analysis"
 org: "MAE 3150 — Engineering Simulations & Design"
@@ -81,8 +82,8 @@ description: >-
   </p>
 
   <div class="proj-img-wrap r">
-    <img class="proj-img" src="/assets/images/bike-frame/vonmises.png" alt="Von-Mises stress distribution" loading="lazy" />
-    <p class="proj-img-caption">Von-Mises stress distribution — modified design with top tube removed and bottom tube cutout</p>
+    <img class="proj-img" src="/assets/images/bike-frame/optimized.png" alt="Optimized frame design" loading="lazy" />
+    <p class="proj-img-caption">Optimized design — modified design with top tube removed and bottom tube cutout</p>
   </div>
 </section>
 
@@ -101,15 +102,9 @@ description: >-
     strength — confirming the result is both safe and material-efficient.
   </p>
 
-  <div class="img-gallery r">
-    <div class="img-slot has-img">
-      <img src="/assets/images/bike-frame/moga.png" alt="MOGA results table" loading="lazy" />
-      <p class="img-caption">MOGA results — 1,511 evaluations converging on 1.16mm optimal thickness</p>
-    </div>
-    <div class="img-slot has-img">
-      <img src="/assets/images/bike-frame/optimized.png" alt="Optimized frame design" loading="lazy" />
-      <p class="img-caption">Optimized design — 42% material reduction, FOS maintained at 3.5×</p>
-    </div>
+  <div class="proj-img-wrap r">
+    <img class="proj-img" src="/assets/images/bike-frame/moga.png" alt="MOGA results table" loading="lazy" />
+    <p class="proj-img-caption">MOGA results — 1,511 evaluations converging on 1.16mm optimal thickness</p>
   </div>
 </section>
 

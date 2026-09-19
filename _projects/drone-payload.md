@@ -1,5 +1,6 @@
 ---
 layout: project-custom
+order: 2
 title: "3D Printed Payload Drone"
 category: "Aerial Robotics"
 org: "Personal Project"
@@ -129,14 +130,14 @@ description: >-
   </div>
   <p class="problem-text r" style="margin-bottom: 1.25rem;">
     With the airframe assembled and electronics validated, we used <strong>BetaFlight
-    Configurator</strong> to set up and tune the flight controller — configuring motor
-    direction, receiver protocol, PID parameters, and arming behavior. Before any flight
+    Configurator</strong> to set up the flight controller — configuring motor
+    direction, receiver protocol, and arming behavior. Before any flight
     attempt, we ran rigorous bench testing: motors spinning up correctly, receiver
     input registering as expected, failsafe behavior confirmed.
   </p>
   <ul class="phase-bullets r">
     <li>Configured BetaFlight for the TAKER G4 board: motor mapping, ESC protocol, RC link setup</li>
-    <li>Tuned PID baseline and confirmed control surface response through stick input testing on the bench</li>
+    <li>Confirmed control surface response through stick input testing on the bench</li>
     <li>Verified failsafe behavior and arming/disarming sequence before moving to outdoor flight</li>
   </ul>
 

@@ -1,5 +1,6 @@
 ---
 layout: project-custom
+order: 6
 title: "Grape Harvest SLF Filtration System"
 category: "Mechanical Design"
 org: "MAE 2250 — Mechanical Design"
