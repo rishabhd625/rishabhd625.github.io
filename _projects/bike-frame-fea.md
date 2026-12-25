@@ -1,6 +1,6 @@
 ---
 layout: project-custom
-order: 1
+order: 5
 title: "Bike Frame FEA Analysis & Optimization"
 category: "Structural Analysis"
 org: "MAE 3150 — Engineering Simulations & Design"

@@ -1,6 +1,6 @@
 ---
 layout: project-custom
-order: 2
+order: 1
 title: "3D Printed Payload Drone"
 category: "Aerial Robotics"
 org: "Personal Project"

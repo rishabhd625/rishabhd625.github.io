@@ -1,6 +1,6 @@
 ---
 layout: project-custom
-order: 5
+order: 6
 title: "Vintage Coffee Grinder Redesign"
 category: "CAD & Mechanical Design"
 org: "MAE 2250 — Introduction to Mechanical Design"

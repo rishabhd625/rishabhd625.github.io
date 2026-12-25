@@ -1,6 +1,6 @@
 ---
 layout: project-custom
-order: 4
+order: 3
 title: "Tactile Coding Blocks"
 category: "Assistive Technology"
 org: "Cornell Assistive Technologies"

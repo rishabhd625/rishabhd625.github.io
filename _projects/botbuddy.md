@@ -1,6 +1,6 @@
 ---
 layout: project-custom
-order: 7
+order: 8
 title: "BotBuddy: Remote-Controlled Robot with Live Video"
 category: "Robotics / Software"
 org: "Personal Project"
