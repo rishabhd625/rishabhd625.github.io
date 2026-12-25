@@ -20,6 +20,11 @@ tags:
 description: >-
   A mobile wheeled robot with a live camera feed and Flask-based remote control,
   accessible from anywhere via Ngrok tunneling. Built to stay connected from afar.
+card_image: /assets/images/cards/botbuddy.jpg
+card_image_alt: "BotBuddy robot with exposed wiring, a camera, and two large wheels"
+card_image_fit: cover
+card_image_position: "50% 50%"
+card_description: "A Raspberry Pi robot with live video, driven from anywhere through a web page."
 ---
 
 <!-- ── MOTIVATION ──────────────────────────────────── -->

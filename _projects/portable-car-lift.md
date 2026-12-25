@@ -19,6 +19,13 @@ tags:
 description: >-
   A portable scissor lift that raises people to car seat height. First prototype built;
   custom lightweight version now in CAD.
+card_image: /assets/images/cards/car-lift.jpg
+card_image_alt: "CAD render of the raised scissor lift with a slatted platform and a linear actuator in the base"
+card_image_fit: cover
+card_image_position: "50% 50%"
+card_description: "A portable scissor lift that raises people to car seat height. First prototype built; custom lightweight version now in CAD."
+featured: true
+featured_order: 4
 ---
 
 <!-- ── PROBLEM ──────────────────────────────────── -->
@@ -127,15 +134,9 @@ description: >-
     The new design keeps the scissor lift but replaces the purchased chair and wooden platform. A
     <strong>linear actuator</strong> pushes the base rod along a C-channel, which raises the scissor arms. The structure uses standard aluminum stock in place of wood to bring the weight down.
   </p>
-  <div class="img-gallery r">
-    <div class="img-slot has-img" style="aspect-ratio: 1 / 1; background: #fff;">
-      <img src="/assets/images/car-lift/cad-partly-raised.png" alt="CAD of the scissor lift partly raised" loading="lazy" style="object-fit: contain;">
-      <p class="img-caption">Partly raised</p>
-    </div>
-    <div class="img-slot has-img" style="aspect-ratio: 1 / 1; background: #fff;">
-      <img src="/assets/images/car-lift/cad-raised.png" alt="CAD of the scissor lift near full height" loading="lazy" style="object-fit: contain;">
-      <p class="img-caption">Near full height</p>
-    </div>
+  <div class="proj-img-wrap r" style="max-width: 460px; margin: 0 auto 2rem;">
+    <img class="proj-img" src="/assets/images/car-lift/cad-full-assembly-light.png" alt="CAD of the raised scissor lift with a slatted platform and a linear actuator in the base" loading="lazy">
+    <p class="proj-img-caption">CAD of the custom lift, raised</p>
   </div>
 
   <div class="callout-box r">

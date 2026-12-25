@@ -431,31 +431,16 @@
     }
 
     /* ── PROJECTS CTA ─────────────────────────────── */
-    .projects-cta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-      background: var(--bg-2);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      border-radius: var(--radius);
-      padding: 1.75rem 2rem;
-      flex-wrap: wrap;
+{% include project-card-styles.html %}
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-rows: 1fr;
+      gap: 1.25rem;
     }
-    .projects-cta-label {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 0.35rem;
-    }
-    .projects-cta-heading {
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text);
+    .featured-more { margin-top: 2rem; }
+    @media (max-width: 860px) {
+      .featured-grid { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
     }
 
     /* ── EDUCATION ────────────────────────────────── */
@@ -635,6 +620,23 @@
   </p>
 </section>
 
+<!-- ══════════════════════ FEATURED PROJECTS ══════════════════════ -->
+{% assign featured = site.projects | where: 'featured', true | sort: 'featured_order' %}
+{% if featured.size > 0 %}
+<section id="featured" class="section">
+  <p class="eyebrow r">Projects</p>
+  <h2 class="section-title r">Featured work</h2>
+  <div class="rule r"></div>
+  <div class="featured-grid">
+    {% for project in featured %}
+    {% include project-card.html project=project compact=true heading='h3' %}
+    {% endfor %}
+  </div>
+  <div class="featured-more r">
+    <a href="/projects/" class="btn btn-ghost">View all projects</a>
+  </div>
+</section>
+{% endif %}
 
 <!-- ══════════════════════ EXPERIENCE ══════════════════════ -->
 <section id="experience" class="section">
@@ -767,19 +769,6 @@
   </div>
 </section>
 
-<!-- ══════════════════════ PROJECTS CTA ══════════════════════ -->
-<div class="section" style="padding-top: 0;">
-  <div class="projects-cta r">
-    <div>
-      <p class="projects-cta-label">Featured Work</p>
-      <p class="projects-cta-heading">See what I've been building →</p>
-    </div>
-    <a href="/projects/" class="btn btn-primary">
-      View Projects
-    </a>
-  </div>
-</div>
-
 <!-- ══════════════════════ EDUCATION ══════════════════════ -->
 <section id="education" class="section">
   <p class="eyebrow r">Education</p>
@@ -831,7 +820,7 @@
 
 <!-- ══════════════════════ FOOTER ══════════════════════ -->
 <footer>
-  <p>Rishabh Dholakia &copy; 2025</p>
+  <p>Rishabh Dholakia &copy; {{ 'now' | date: '%Y' }}</p>
 </footer>
 
 <script>

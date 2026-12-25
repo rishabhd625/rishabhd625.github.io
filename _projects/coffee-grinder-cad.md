@@ -18,6 +18,11 @@ description: >-
   A fully constrained Fusion 360 assembly redesigning a 1930s Peugeot hand-crank
   coffee grinder using modern McMaster-Carr components — the assignment was about
   making sourcing and machining decisions that could actually be built.
+card_image: /assets/images/cards/coffee-grinder.jpg
+card_image_alt: "CAD render of the coffee grinder with cutaway windows showing the gears and burrs"
+card_image_fit: cover
+card_image_position: "50% 30%"
+card_description: "A 1930s Peugeot hand-crank grinder redesigned in CAD with off-the-shelf parts."
 ---
 
 <!-- ── THE ASSIGNMENT ──────────────────────────────────── -->

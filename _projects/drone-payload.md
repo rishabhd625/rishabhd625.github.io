@@ -18,6 +18,13 @@ tags:
 description: >-
   A fully 3D-printed quadcopter designed and built from scratch to carry up to 1lb of payload.
   Custom airframe, hand-soldered electronics, and BetaFlight configuration — flight achieved.
+card_image: /assets/images/cards/drone.jpg
+card_image_alt: "White 3D-printed quadcopter sitting in grass"
+card_image_fit: cover
+card_image_position: "50% 50%"
+card_description: "A fully 3D-printed quadcopter designed to carry up to 1 lb of payload; achieved liftoff."
+featured: true
+featured_order: 1
 ---
 
 <!-- ── OVERVIEW ──────────────────────────────────── -->
@@ -29,7 +36,7 @@ description: >-
     optimized for low weight at the cost of structural margin, and swapping in a payload
     bay isn't straightforward. This project started from a blank CAD canvas: design and
     build a fully 3D-printed quadcopter, from airframe geometry to flight controller
-    configuration, capable of carrying up to <strong>1lb of payload</strong>. Every component
+    configuration, designed to carry up to <strong>1lb of payload</strong>. Every component
     was either designed, sourced, assembled, or soldered by hand.
   </p>
 
@@ -126,7 +133,7 @@ description: >-
 <section class="proj-section">
   <div class="phase-header r">
     <span class="phase-num">03</span>
-    <span class="phase-name">Software & Flight Testing</span>
+    <span class="phase-name">Software & Testing</span>
   </div>
   <p class="problem-text r" style="margin-bottom: 1.25rem;">
     With the airframe assembled and electronics validated, we used <strong>BetaFlight
@@ -138,17 +145,15 @@ description: >-
   <ul class="phase-bullets r">
     <li>Configured BetaFlight for the TAKER G4 board: motor mapping, ESC protocol, RC link setup</li>
     <li>Confirmed control surface response through stick input testing on the bench</li>
-    <li>Verified failsafe behavior and arming/disarming sequence before moving to outdoor flight</li>
+    <li>Verified failsafe behavior and arming/disarming sequence before the first outdoor flight attempt</li>
   </ul>
 
   <div class="callout-box r" style="margin-top: 1.5rem;">
     <p class="callout-eyebrow">Result</p>
-    <p class="callout-title">Flight achieved — with room to grow</p>
+    <p class="callout-title">Achieved liftoff, then crashed</p>
     <p class="callout-text">
-      The drone flew. That said, further simulation testing and software debugging would
-      be needed to improve reliability for repeated or sustained flight. We hit the core
-      engineering goal — a fully 3D-printed, hand-built quadcopter that leaves the ground —
-      and identified clearly where the next iteration should focus.
+      The drone lifted off, then crashed. The most likely cause was that the flight software
+      was set up for the wrong frame type. It never flew with a payload.
     </p>
   </div>
 </section>

@@ -21,6 +21,13 @@ description: >-
   A library of 3D-printed tactile coding blocks with embedded braille, enabling visually
   impaired students to physically build code — at ~$15/block vs. $500+ market alternatives.
   2nd Place at the RESNA 2026 Student Design Challenge.
+card_image: /assets/images/cards/tactile-blocks.jpg
+card_image_alt: "Black 3D-printed coding block with white braille, the word when, and play icons"
+card_image_fit: cover
+card_image_position: "60% 50%"
+card_description: "3D-printed braille coding blocks for visually impaired students. 2nd place, RESNA 2026."
+featured: true
+featured_order: 3
 ---
 
 <!-- ── PROBLEM ──────────────────────────────── -->

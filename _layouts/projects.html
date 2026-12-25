@@ -199,47 +199,7 @@
       line-height: 1.7;
     }
 
-    /* ── PROJECT CARD (for future use) ───────────── */
-    .project-card {
-      background: var(--bg-2);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.75rem;
-      text-decoration: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-    }
-    .project-card:hover {
-      border-color: rgba(91,141,239,0.3);
-      transform: translateY(-3px);
-      box-shadow: 0 8px 28px rgba(0,0,0,0.35);
-    }
-
-    .project-card-tag {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
-    .project-card-title {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--text);
-      letter-spacing: -0.02em;
-      line-height: 1.3;
-    }
-
-    .project-card-desc {
-      font-size: 0.88rem;
-      color: var(--muted);
-      line-height: 1.72;
-      flex: 1;
-    }
-
+{% include project-card-styles.html %}
     .chip-row {
       display: flex;
       flex-wrap: wrap;
@@ -333,22 +293,8 @@
     {% if site.projects.size > 0 %}
       {% assign sorted_projects = site.projects | sort: 'order' %}
       {% for project in sorted_projects %}
-        <a class="project-card r" href="{{ project.url }}">
-          {% if project.category %}
-            <span class="project-card-tag">{{ project.category }}</span>
-          {% endif %}
-          <h2 class="project-card-title">{{ project.title }}</h2>
-          {% if project.description %}
-            <p class="project-card-desc">{{ project.description }}</p>
-          {% endif %}
-          {% if project.tags %}
-            <div class="chip-row">
-              {% for tag in project.tags %}
-                <span class="chip">{{ tag }}</span>
-              {% endfor %}
-            </div>
-          {% endif %}
-        </a>
+        {% if forloop.index <= 2 %}{% assign eager = true %}{% else %}{% assign eager = false %}{% endif %}
+        {% include project-card.html project=project eager=eager %}
       {% endfor %}
     {% else %}
       <div class="empty-state r">
@@ -367,7 +313,7 @@
 
 <!-- ══════════════════════ FOOTER ══════════════════════ -->
 <footer>
-  <p>Rishabh Dholakia &copy; 2025</p>
+  <p>Rishabh Dholakia &copy; {{ 'now' | date: '%Y' }}</p>
 </footer>
 
 <script>

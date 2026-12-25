@@ -1,0 +1,30 @@
+{%- comment -%}
+  Shared project card.
+    project  the project to show
+    compact  true hides the skill tags (homepage)
+    eager    true loads the image right away (cards on the first screen)
+    heading  heading tag, defaults to h2
+  Front matter: card_image, card_image_alt, card_image_fit (cover or contain),
+  card_image_position (any object-position value), card_description.
+{%- endcomment -%}
+{%- assign p = include.project -%}
+{%- assign tag_name = include.heading | default: 'h2' -%}
+{%- assign card_text = p.card_description | default: p.description -%}
+<a class="project-card r" href="{{ p.url }}">
+  {% if p.card_image %}
+  <div class="project-card-media">
+    <img src="{{ p.card_image }}" alt="{{ p.card_image_alt | escape }}"{% unless include.eager %} loading="lazy"{% endunless %} style="object-fit: {{ p.card_image_fit | default: 'cover' }}; object-position: {{ p.card_image_position | default: '50% 50%' }};">
+  </div>
+  {% endif %}
+  <div class="project-card-body">
+    {% if p.category %}<span class="project-card-tag">{{ p.category }}</span>{% endif %}
+    <{{ tag_name }} class="project-card-title">{{ p.title }}</{{ tag_name }}>
+    {% if card_text %}<p class="project-card-desc">{{ card_text }}</p>{% endif %}
+    {% if p.tags and include.compact != true %}
+    <div class="chip-row">
+      {% for tag in p.tags %}<span class="chip">{{ tag }}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</a>

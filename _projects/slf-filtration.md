@@ -19,6 +19,11 @@ description: >-
   A mechanical density-based filtration device to separate spotted lanternflies from
   harvested grapes — built for Cornell CALS, E&J Gallo Winery, and National Grape.
   Three prototype iterations converging on 64-second water retention and 8kg load capacity.
+card_image: /assets/images/cards/slf-filtration.jpg
+card_image_alt: "Final filtration prototype, a white cylinder with three sections and a hand crank"
+card_image_fit: cover
+card_image_position: "50% 25%"
+card_description: "A hand-cranked device that uses water to separate spotted lanternflies from grapes."
 ---
 
 <!-- ── PROBLEM ──────────────────────────────────── -->

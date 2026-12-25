@@ -18,6 +18,11 @@ tags:
 description: >-
   Shell-theory FEA and MOGA-driven optimization of an aluminum bike-share frame.
   Achieved 42% material reduction while maintaining a factor of safety of 3.5.
+card_image: /assets/images/cards/bike-frame.jpg
+card_image_alt: "Deformation plot of the baseline bike frame, highest in red near the seat"
+card_image_fit: cover
+card_image_position: "50% 50%"
+card_description: "FEA and optimization that cut tube material by 42% at a 3.5 factor of safety."
 ---
 
 <!-- ── PROBLEM ──────────────────────────────────── -->

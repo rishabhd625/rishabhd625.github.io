@@ -19,6 +19,13 @@ description: >-
   A 1.5 m balsa and spruce glider built to stay airborne as long as possible over 20 meters.
   Laser-cut ribs with 57% of the material removed, stability checked in XFLR5, and a straight
   flight of about 6 seconds.
+card_image: /assets/images/cards/glider.jpg
+card_image_alt: "Completed glider with a yellow tissue-covered wing resting on its launcher"
+card_image_fit: cover
+card_image_position: "50% 50%"
+card_description: "A 1.5 m balsa and spruce glider that flew straight for about 6 seconds."
+featured: true
+featured_order: 2
 ---
 
 <!-- ── PROBLEM ──────────────────────────────────── -->
